@@ -1,0 +1,18 @@
+service_category,pc_start,pc_end,pct_change
+Durable Medical Equipment,213.0,534.0,150.6
+Ambulatory Surgical Center,82.0,200.0,143.9
+Treatments,422.0,995.0,135.8
+FQHC / Rural Health Clinic,53.0,104.0,97.6
+Outpatient Hospital,1357.0,2577.0,89.9
+Inpatient Rehab Facility,177.0,330.0,87.1
+Hospice,287.0,444.0,54.6
+Tests,209.0,321.0,53.9
+Evaluation & Management,846.0,1064.0,25.7
+Imaging,196.0,232.0,18.4
+Procedures,434.0,474.0,9.3
+Inpatient Hospital,2481.0,2703.0,8.9
+Skilled Nursing Facility,754.0,804.0,6.5
+Home Health,417.0,439.0,5.1
+Ambulance,133.0,138.0,4.0
+Outpatient Dialysis,244.0,182.0,-25.4
+Long-Term Care Hospital,125.0,69.0,-45.0
